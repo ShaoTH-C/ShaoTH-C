@@ -9,7 +9,7 @@
 
 [**ChromaStack3D**](https://github.com/ShaoTH-C/chromastack3d) · Calibrate four filaments from a photograph and preview how their colours stack in a print. [Open app](https://chromastack3d.com/)
 
-## Robotics research
+## Robotics
 
 | Project | Experiment |
 | --- | --- |
